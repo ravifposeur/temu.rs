@@ -50,7 +50,7 @@ impl Ticket {
 
 #[derive(Debug, Clone, Serialize)]
 pub struct MatchResult {
-    pub match_id: String,
+    pub match_id: Uuid,
     pub tickets: Vec<Ticket>,
     pub region: String,
 }
